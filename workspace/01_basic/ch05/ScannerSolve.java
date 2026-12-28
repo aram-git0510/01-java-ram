@@ -22,7 +22,7 @@ public class ScannerSolve {
         int eng = scanner.nextInt();
 
         int sum = kor + eng;
-        double avg = sum / 2.0;
+        double avg = (double)sum / 2;
 
         System.out.printf("%s님의 총점 : %d, 평균 : %.1f", name, sum, avg);
 
