@@ -4,7 +4,7 @@ package ch08;
 // 몇달이 지나야 급여가 1억을 넘기는가?
 public class WhileSalaryTest {
     public static void main(String[] args){
-        int month = 1; // 근무당
+        int month = 1; // 근무달
         int salary = 1; // 월급
 
         while(salary < 100_000_000){
