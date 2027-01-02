@@ -6,8 +6,24 @@ import java.util.Scanner;
 public class StarPyramidSolve {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        int height;
+        do {
+            System.out.print("피라미드 층수 입력 (1~10): ");
+            height = scanner.nextInt();
 
-        // 이곳에 코드를 작성하세요.
+            if(height < 1 || height > 10){
+                System.out.println("1~10 사이의 숫자를 입력해 주세요.");
+            }
+        } while (height < 1 || height > 10);
 
+        for (int i = 1; i < height; i++) {
+            for (int k = 0; k < height-i; k++) {
+                System.out.print(" ");
+            }
+            for (int k = 0; k < 2*i-1; k++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
     }
 }
